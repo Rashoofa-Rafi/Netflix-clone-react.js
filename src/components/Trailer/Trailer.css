@@ -1,0 +1,47 @@
+.trailer-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+  }
+  
+  .trailer-container {
+    position: relative;
+    width: 80%;
+    max-width: 900px;
+    background: #181818;
+    padding: 25px;
+    border-radius: 8px;
+    color: white;
+  }
+  
+  .trailer-container h2 {
+    margin-bottom: 20px;
+  }
+  
+  .trailer-container iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+  }
+  
+  .close-btn {
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 600px) {
+    .trailer-container {
+      width: 95%;
+      padding: 15px;
+    }
+  }
